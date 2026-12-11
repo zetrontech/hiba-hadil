@@ -42,9 +42,9 @@ export default function App() {
       {!opened && (
         <section className={'cover' + (leaving ? ' cover--leave' : '')}>
           <div className="cover__inner">
-            <img className="cover__mono" src="/calligraphy.png" alt="Hiba & Hadil calligraphy" />
-            <p className="cover__names">HIBA . HADIL</p>
-            <p className="cover__date">9.4.2027</p>
+            <img className="cover__mono" src="/calligraphy.png" alt="Hadil & Hiba calligraphy" />
+            <p className="cover__names">HADIL . HIBA</p>
+            <p className="cover__date">9 &amp; 11 . 4 . 2027</p>
             <span className="cover__rule" />
             <p className="cover__dua" dir="rtl" lang="ar">
               عسى هذا القبول مُكللاً بالبهجات

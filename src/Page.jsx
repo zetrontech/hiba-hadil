@@ -12,7 +12,7 @@ const EVENTS = [
     map: 'https://maps.app.goo.gl/8eHafiqnFeasAzXV8',
   },
   {
-    label: 'Wedding Reception',
+    label: 'Wedding',
     date: 'Sunday, 11 April 2027',
     time: '12:00 PM',
     venue: 'Kairali Auditorium',
@@ -82,7 +82,7 @@ export default function Page() {
         <Divider />
         <p className="lead rv">
           With hearts full of joy and gratitude, we cordially invite your esteemed presence along with your family on the
-          auspicious occasion of the Nikah ceremony of our beloved ones. Your prayers, blessings, and gracious presence will
+          auspicious occasion of the Nikah and wedding celebrations of our beloved ones. Your prayers, blessings, and gracious presence will
           make this sacred and joyous occasion truly memorable.
         </p>
         <div className="scroll-hint" aria-hidden="true">
@@ -103,17 +103,17 @@ export default function Page() {
         <p className="verse-ref rv">Surah Ar-Rum · 30:21</p>
         <p className="verse-en rv">“And He placed between you affection and mercy.”</p>
         <span className="rule rv" />
-        <h1 className="name rv">Fathima Hiba</h1>
-        <p className="parents rv">D/O Hamza &amp; Soudha</p>
+        <h1 className="name rv">Muhammad Hadil PP</h1>
+        <p className="parents rv">S/O Hameed &amp; Sahira</p>
         <div className="rings rv">
           <span />
           <Rings />
           <span />
         </div>
-        <h1 className="name rv">Muhammad Hadil PP</h1>
-        <p className="parents rv">S/O Hameed &amp; Sahira</p>
+        <h1 className="name rv">Fathima Hiba</h1>
+        <p className="parents rv">D/O Hamza &amp; Soudha</p>
         <span className="rule rv" />
-        <p className="date-line rv">Friday, 9 April 2027</p>
+        <p className="date-line rv">9 &amp; 11 April 2027</p>
         <div className="chev" aria-hidden="true">
           <svg width="18" height="22" viewBox="0 0 18 22" fill="none" stroke="currentColor" strokeWidth="1.3">
             <path d="M2 2l7 7 7-7M2 12l7 7 7-7" />
@@ -151,9 +151,9 @@ export default function Page() {
             <i>✦</i>
             <span />
           </div>
-          <p className="cd__title">Counting down to the Nikah</p>
+          <p className="cd__title">Counting down to the Wedding</p>
           <Countdown />
-          <p className="cd__foot">Friday · 9 April 2027 · 4:00 PM</p>
+          <p className="cd__foot">Sunday · 11 April 2027 · 12:00 PM</p>
         </div>
 
         <div className="glass wishes rv">
@@ -171,7 +171,7 @@ export default function Page() {
           <i>✦</i>
           <span />
         </div>
-        <p className="closing rv">Fathima Hiba &amp; Muhammad Hadil</p>
+        <p className="closing rv">Muhammad Hadil &amp; Fathima Hiba</p>
 
         <footer className="credit">
           <Credit />

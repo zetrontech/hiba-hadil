@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 
-const TARGET = new Date('2027-04-09T16:00:00+05:30').getTime()
+const TARGET = new Date('2027-04-11T12:00:00+05:30').getTime()
 
 function left() {
   const d = Math.max(0, TARGET - Date.now())
