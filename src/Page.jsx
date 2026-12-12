@@ -113,7 +113,7 @@ export default function Page() {
         </div>
         <h1 className="name rv">Fathima Hiba</h1>
         <p className="parents rv">D/O (Late) Hamza &amp; Soudha</p>
-        <p className="house rv">Alfouse, Madakkara</p>
+        <p className="house rv">Alfouz House, Madakkara</p>
         <span className="rule rv" />
         <p className="date-line rv">9 &amp; 11 April 2027</p>
         <div className="chev" aria-hidden="true">
@@ -145,8 +145,8 @@ export default function Page() {
         ))}
       </section>
 
-      {/* 4. Countdown + dua + footer */}
-      <section className="sec sec--mauve">
+      {/* 4. Countdown */}
+      <section className="sec">
         <div className="glass rv">
           <div className="divider divider--sm" aria-hidden="true">
             <span />
@@ -158,8 +158,13 @@ export default function Page() {
           <p className="cd__foot">Sunday · 11 April 2027 · 12:00 PM</p>
         </div>
 
-        <div className="glass dua rv">
+      </section>
+
+      {/* 5. Dua + footer */}
+      <section className="sec">
+        <div className="dua rv">
           <p className="dua__title">A Dua for the Couple</p>
+          <Divider />
           <p className="dua__ar" dir="rtl" lang="ar">
             بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا
             <br />
@@ -168,15 +173,15 @@ export default function Page() {
           <p className="dua__en">
             “May Allah bless you both, shower His blessings upon you both, and unite you both in goodness.”
           </p>
+          <Divider />
           <p className="dua__sha">In Sha Allah</p>
         </div>
 
-        <div className="divider divider--light rv" aria-hidden="true">
-          <span />
-          <i>✦</i>
-          <span />
-        </div>
-        <p className="closing rv">Muhammad Hadil &amp; Fathima Hiba</p>
+        <p className="closing rv">
+          Muhammad Hadil
+          <br />
+          &amp; Fathima Hiba
+        </p>
 
         <footer className="credit">
           <Credit />

@@ -101,8 +101,6 @@ a { color: inherit; }
 .divider span { flex: 1; height: 1px; background: linear-gradient(90deg, transparent, rgba(122,18,38,.35), transparent); }
 .divider i { font-style: normal; font-size: 13px; }
 .divider--sm { margin: 0 auto 18px; }
-.divider--light { color: var(--cream); }
-.divider--light span { background: linear-gradient(90deg, transparent, rgba(247,233,221,.55), transparent); }
 
 .h-script { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 32px; color: var(--wine); }
 .lead { font-family: 'Lora', serif; font-style: italic; font-size: 14.5px; line-height: 1.95; color: #4a3a3c; }
@@ -147,37 +145,34 @@ a { color: inherit; }
   font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase;
 }
 
-/* Mauve section */
-.sec--mauve { max-width: none; width: 100%; }
-.sec--mauve::before {
-  content: ''; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(180deg, rgba(150,110,120,0) 0%, rgba(150,110,120,.78) 14%, rgba(146,104,114,.86) 100%);
-}
+/* Countdown card */
 .glass {
   width: min(100%, 440px);
   padding: 30px 22px 26px; border-radius: 20px;
   background: rgba(246,238,236,.9); border: 1px solid rgba(255,255,255,.6);
   box-shadow: 0 18px 44px rgba(61,10,20,.18);
 }
-.cd__title { font-family: 'Cinzel', serif; font-size: 12.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--wine); }
+.cd__title { text-wrap: balance; font-family: 'Cinzel', serif; font-size: 12.5px; letter-spacing: .24em; text-transform: uppercase; color: var(--wine); }
 .cd__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 22px 0 18px; }
 .cd__cell { padding: 14px 0 10px; border-radius: 12px; background: rgba(203,168,175,.32); border: 1px solid rgba(122,18,38,.14); display: flex; flex-direction: column; align-items: center; }
 .cd__num { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 30px; line-height: 1; color: var(--wine); }
 .cd__lbl { font-family: 'Cinzel', serif; font-size: 8.5px; letter-spacing: .2em; text-transform: uppercase; color: #8d6b71; margin-top: 6px; }
 .cd__foot { font-family: 'Cinzel', serif; font-size: 9.5px; letter-spacing: .18em; text-transform: uppercase; color: #8d6b71; }
 
-.dua { margin-top: 34px; background: rgba(248,242,233,.96); }
-.dua__title { font-family: 'Cinzel', serif; font-weight: 600; font-size: 12.5px; letter-spacing: .26em; text-transform: uppercase; color: #86682c; }
-.dua__ar { font-family: 'Amiri', serif; font-size: 23px; line-height: 2.2; color: #86682c; margin-top: 16px; }
-.dua__en { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 18px; line-height: 1.7; color: #55463a; margin-top: 14px; }
-.dua__sha { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 30px; color: #55463a; margin-top: 20px; }
+.dua { width: 100%; }
+.dua__title { font-family: 'Cinzel', serif; font-weight: 600; font-size: 13px; letter-spacing: .28em; text-transform: uppercase; color: var(--deep); max-width: 190px; margin: 0 auto; line-height: 1.9; text-wrap: balance; }
+.dua .divider { margin: 16px auto; }
+.dua__ar { font-family: 'Amiri', serif; font-size: 23px; line-height: 2.1; color: var(--wine); }
+.dua__en { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 600; font-size: 19px; line-height: 1.6; color: var(--deep); margin-top: 12px; padding: 0 10px; }
+.dua__sha { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 38px; color: var(--wine); }
 
-.closing { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 26px; color: #fff; text-shadow: 0 2px 12px rgba(61,10,20,.45); }
+.closing { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: 23px; line-height: 1.25; color: var(--wine); margin-top: 26px; text-shadow: 0 0 6px #fff, 0 0 10px #fff, 0 0 16px #fff; }
 
 .credit {
-  margin-top: 60px;
+  margin-top: 16px;
+  text-shadow: 0 0 5px #fff, 0 0 9px #fff, 0 0 14px #fff;
   font-family: 'Cinzel', serif; font-size: 10.5px; letter-spacing: .2em; text-transform: uppercase;
-  color: #fff; text-shadow: 0 1px 6px rgba(61,10,20,.5);
+  color: var(--deep);
 }
 .credit a span:last-child { text-decoration: underline; text-underline-offset: 3px; }
 
