@@ -103,15 +103,17 @@ export default function Page() {
         <p className="verse-ref rv">Surah Ar-Rum · 30:21</p>
         <p className="verse-en rv">“And He placed between you affection and mercy.”</p>
         <span className="rule rv" />
-        <h1 className="name rv">Muhammad Hadil PP</h1>
-        <p className="parents rv">S/O Hameed &amp; Sahira</p>
+        <h1 className="name rv">Muhammad Hadil</h1>
+        <p className="parents rv">S/O (Late) Hameed PP &amp; Sahira N</p>
+        <p className="house rv">Hamd House, Madakkara</p>
         <div className="rings rv">
           <span />
           <Rings />
           <span />
         </div>
         <h1 className="name rv">Fathima Hiba</h1>
-        <p className="parents rv">D/O Hamza &amp; Soudha</p>
+        <p className="parents rv">D/O (Late) Hamza &amp; Soudha</p>
+        <p className="house rv">Alfouse, Madakkara</p>
         <span className="rule rv" />
         <p className="date-line rv">9 &amp; 11 April 2027</p>
         <div className="chev" aria-hidden="true">
@@ -143,7 +145,7 @@ export default function Page() {
         ))}
       </section>
 
-      {/* 4. Countdown + best wishes + footer */}
+      {/* 4. Countdown + dua + footer */}
       <section className="sec sec--mauve">
         <div className="glass rv">
           <div className="divider divider--sm" aria-hidden="true">
@@ -156,14 +158,17 @@ export default function Page() {
           <p className="cd__foot">Sunday · 11 April 2027 · 12:00 PM</p>
         </div>
 
-        <div className="glass wishes rv">
-          <p className="wishes__title">With Best Wishes</p>
-          <p className="wishes__names">
-            Hanshi, Shyjal, Izza Amrin,
+        <div className="glass dua rv">
+          <p className="dua__title">A Dua for the Couple</p>
+          <p className="dua__ar" dir="rtl" lang="ar">
+            بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا
             <br />
-            Luhan Laik
+            وَجَمَعَ بَيْنَكُمَا بِخَيْرٍ
           </p>
-          <p className="wishes__fam">&amp; PP Family</p>
+          <p className="dua__en">
+            “May Allah bless you both, shower His blessings upon you both, and unite you both in goodness.”
+          </p>
+          <p className="dua__sha">In Sha Allah</p>
         </div>
 
         <div className="divider divider--light rv" aria-hidden="true">
